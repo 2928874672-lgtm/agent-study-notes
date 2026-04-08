@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+paper-agent/.venv/
+paper-agent/data/output.json
+paper-agent/data/outputs/
+paper-agent/data/summary.json

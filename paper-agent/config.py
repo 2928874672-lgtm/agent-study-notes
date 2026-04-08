@@ -1,0 +1,5 @@
+INPUT_DIR = "data/inputs"
+OUTPUT_DIR = "data/outputs"
+SUMMARY_PATH = "data/summary.json"
+MODEL_NAME = "kimi-k2.5"
+BASE_URL = "https://api.moonshot.cn/v1"

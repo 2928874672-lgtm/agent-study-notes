@@ -1,0 +1,1 @@
+This study investigates the use of multimodal foundation models in medical imaging diagnosis. By integrating radiology images with textual clinical notes, the proposed system improves diagnostic support and helps physicians identify subtle abnormalities. The results suggest that multimodal reasoning can enhance both accuracy and interpretability in clinical decision-making.
