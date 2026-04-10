@@ -8,7 +8,11 @@
 2. 为每篇摘要构造 Prompt
 3. 调用 Kimi 生成结构化结果
 4. 保存单篇结果到 `data/outputs/`
-5. 保存总汇总到 `data/summary.json`
+5. 保存单篇结果汇总到 `data/summary.json`
+6. 基于所有单篇结果生成全局综述报告
+7. 保存全局综述到 `data/global_report.json`
+8. 如果结果结构不符合预期，自动尝试修复一次
+9. 保存本次运行统计到 `data/run_stats.json`
 
 ## 当前文件结构
 
@@ -19,6 +23,8 @@
 - `data/inputs/`：输入摘要目录
 - `data/outputs/`：单篇输出目录
 - `data/summary.json`：汇总结果
+- `data/global_report.json`：全局综述报告
+- `data/run_stats.json`：运行统计
 
 ## 运行方式
 
@@ -60,7 +66,10 @@ python3 main.py
 - 理解 `utils.py` 的文件读取和 JSON 保存
 - 理解 `call_llm()` 如何调用模型并解析 JSON
 - 理解如何批量处理多个文件
-- 学会检查 `data/outputs/` 和 `data/summary.json`
+- 理解两阶段工作流：单篇分析 -> 全局综述
+- 理解结果校验与自动修复
+- 理解轻量日志和运行统计
+- 学会检查 `data/outputs/`、`data/summary.json`、`data/global_report.json` 和 `data/run_stats.json`
 
 ## 下一步计划
 
@@ -68,4 +77,5 @@ python3 main.py
 
 - 增强错误处理
 - 调整 Prompt 提升输出稳定性
-- 支持批量处理多篇摘要
+- 增强单文件失败时的容错能力
+- 继续向更完整的 Agent workflow 升级

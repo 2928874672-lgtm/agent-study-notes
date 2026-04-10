@@ -6,3 +6,5 @@ paper-agent/.venv/
 paper-agent/data/output.json
 paper-agent/data/outputs/
 paper-agent/data/summary.json
+paper-agent/data/global_report.json
+paper-agent/data/run_stats.json
